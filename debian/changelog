@@ -1,3 +1,13 @@
+pardus-wallpaper-25-0 (1.1.0) yirmibes; urgency=medium
+
+  [ Yusuf Düzgün ]
+  * add new wallpapers
+
+  [ Fatih Altun ]
+  * Fix Pardus25-0_On-Peak dark/light name
+
+ -- Fatih Altun <fatih.altun@pardus.org.tr>  Sun, 23 Nov 2025 15:10:23 +0300
+
 pardus-wallpaper-25-0 (1.0.1) yirmibes; urgency=medium
 
   [ Yusuf Düzgün ]
